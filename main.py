@@ -1,4 +1,4 @@
-"""Publish the one-line entry to the required output location."""
+"""Publish the one-line competition entry to the designated output location."""
 
 from pathlib import Path
 
